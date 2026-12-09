@@ -1,0 +1,2 @@
+0
+SimpleGoal|Run|Run for 15 minutes every day|46|False
